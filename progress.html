@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress - Bufori Bright</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <img src="images/logo.jpeg" alt="Bufori Bright Logo" class="bb-logo-img">
+                        <span class="logo-text">Bufori Bright</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="team.html" class="nav-link">Our Team</a></li>
+                    <li><a href="fundraising.html" class="nav-link">Fundraising</a></li>
+                    <li><a href="money-management.html" class="nav-link">Money Management</a></li>
+                    <li><a href="social.html" class="nav-link">Social Media</a></li>
+                    <li><a href="progress.html" class="nav-link active">Progress</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Project Progress</h1>
+                <p class="page-subtitle">Track our journey from concept to completion</p>
+            </div>
+        </section>
+
+        <section class="overall-progress">
+            <div class="container">
+                <h2 class="section-title">Overall Project Status</h2>
+                <div class="progress-overview">
+                    <div class="progress-circle">
+                        <div class="circle-progress">
+                            <div class="progress-percentage">35%</div>
+                            <div class="progress-label">Complete</div>
+                        </div>
+                    </div>
+                    <div class="progress-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                            <div class="detail-info">
+                                <h4>Started</h4>
+                                <p>February 1, 2026</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-flag-checkered"></i>
+                            </div>
+                            <div class="detail-info">
+                                <h4>Target Completion</h4>
+                                <p>June 30, 2026</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="detail-info">
+                                <h4>Time Remaining</h4>
+                                <p class="countdown" data-target="2026-06-30T23:59:59">Loading...</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="detail-info">
+                                <h4>Team Members</h4>
+                                <p>12 Active Participants</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="milestone-progress">
+            <div class="container">
+                <h2 class="section-title">Project Milestones</h2>
+                <div class="milestone-timeline">
+                    <div class="milestone completed">
+                        <div class="milestone-marker">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="milestone-content">
+                            <h3>Project Kickoff</h3>
+                            <p class="milestone-date">February 1, 2026</p>
+                            <p>Team formation and initial planning completed. Roles assigned and project timeline established.</p>
+                            <div class="milestone-status completed">Completed</div>
+                        </div>
+                    </div>
+
+                    <div class="milestone completed">
+                        <div class="milestone-marker">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="milestone-content">
+                            <h3>Design Phase</h3>
+                            <p class="milestone-date">February 15, 2026</p>
+                            <p>Initial go-kart designs completed. Engineering drawings and material requirements finalized.</p>
+                            <div class="milestone-status completed">Completed</div>
+                        </div>
+                    </div>
+
+                    <div class="milestone in-progress">
+                        <div class="milestone-marker">
+                            <i class="fas fa-spinner"></i>
+                        </div>
+                        <div class="milestone-content">
+                            <h3>Fundraising Campaign</h3>
+                            <p class="milestone-date">February 20 - June 30, 2026</p>
+                            <p>Active fundraising through events, donations, and sponsorships. Currently at 25% of goal.</p>
+                            <div class="milestone-status in-progress">In Progress</div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="milestone upcoming">
+                        <div class="milestone-marker">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="milestone-content">
+                            <h3>Material Procurement</h3>
+                            <p class="milestone-date">March 15, 2026</p>
+                            <p>Order and receive all necessary materials and components for go-kart construction.</p>
+                            <div class="milestone-status upcoming">Upcoming</div>
+                        </div>
+                    </div>
+
+                    <div class="milestone upcoming">
+                        <div class="milestone-marker">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="milestone-content">
+                            <h3>Construction Phase</h3>
+                            <p class="milestone-date">April 1 - May 15, 2026</p>
+                            <p>Build the go-kart chassis, install components, and perform initial testing.</p>
+                            <div class="milestone-status upcoming">Upcoming</div>
+                        </div>
+                    </div>
+
+                    <div class="milestone upcoming">
+                        <div class="milestone-marker">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="milestone-content">
+                            <h3>Testing & Safety</h3>
+                            <p class="milestone-date">May 16 - June 15, 2026</p>
+                            <p>Comprehensive safety testing and performance optimization.</p>
+                            <div class="milestone-status upcoming">Upcoming</div>
+                        </div>
+                    </div>
+
+                    <div class="milestone upcoming">
+                        <div class="milestone-marker">
+                            <i class="fas fa-flag-checkered"></i>
+                        </div>
+                        <div class="milestone-content">
+                            <h3>Project Completion</h3>
+                            <p class="milestone-date">June 30, 2026</p>
+                            <p>Final unveiling and demonstration of the completed Bufori Bright go-kart!</p>
+                            <div class="milestone-status upcoming">Final Goal</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-progress">
+            <div class="container">
+                <h2 class="section-title">Current Tasks</h2>
+                <div class="task-categories">
+                    <div class="task-category">
+                        <h3>Engineering Tasks</h3>
+                        <div class="task-list">
+                            <div class="task-item completed">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Chassis Design</h4>
+                                    <p>Complete structural design and CAD drawings</p>
+                                </div>
+                                <div class="task-status">Completed</div>
+                            </div>
+
+                            <div class="task-item in-progress">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-spinner"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Suspension System</h4>
+                                    <p>Design and calculate suspension geometry</p>
+                                </div>
+                                <div class="task-status">75% Complete</div>
+                            </div>
+
+                            <div class="task-item pending">
+                                <div class="task-checkbox">
+                                    <i class="far fa-circle"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Steering System</h4>
+                                    <p>Design steering mechanism and linkage</p>
+                                </div>
+                                <div class="task-status">Not Started</div>
+                            </div>
+
+                            <div class="task-item pending">
+                                <div class="task-checkbox">
+                                    <i class="far fa-circle"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Brake System</h4>
+                                    <p>Design hydraulic brake system</p>
+                                </div>
+                                <div class="task-status">Not Started</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-category">
+                        <h3>Fundraising Tasks</h3>
+                        <div class="task-list">
+                            <div class="task-item completed">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Website Launch</h4>
+                                    <p>Create and launch project website</p>
+                                </div>
+                                <div class="task-status">Completed</div>
+                            </div>
+
+                            <div class="task-item in-progress">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-spinner"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Sponsor Outreach</h4>
+                                    <p>Contact local businesses for sponsorships</p>
+                                </div>
+                                <div class="task-status">In Progress</div>
+                            </div>
+
+                            <div class="task-item in-progress">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-spinner"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Social Media Campaign</h4>
+                                    <p>Regular updates and engagement</p>
+                                </div>
+                                <div class="task-status">Active</div>
+                            </div>
+
+                            <div class="task-item pending">
+                                <div class="task-checkbox">
+                                    <i class="far fa-circle"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Talent Show</h4>
+                                    <p>Organize April talent show fundraiser</p>
+                                </div>
+                                <div class="task-status">Planning</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-category">
+                        <h3>Marketing Tasks</h3>
+                        <div class="task-list">
+                            <div class="task-item completed">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Brand Identity</h4>
+                                    <p>Create logo and brand guidelines</p>
+                                </div>
+                                <div class="task-status">Completed</div>
+                            </div>
+
+                            <div class="task-item completed">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Social Media Setup</h4>
+                                    <p>Create accounts on all platforms</p>
+                                </div>
+                                <div class="task-status">Completed</div>
+                            </div>
+
+                            <div class="task-item in-progress">
+                                <div class="task-checkbox">
+                                    <i class="fas fa-spinner"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Content Creation</h4>
+                                    <p>Photos and videos of project progress</p>
+                                </div>
+                                <div class="task-status">Ongoing</div>
+                            </div>
+
+                            <div class="task-item pending">
+                                <div class="task-checkbox">
+                                    <i class="far fa-circle"></i>
+                                </div>
+                                <div class="task-info">
+                                    <h4>Press Release</h4>
+                                    <p>Send to local media outlets</p>
+                                </div>
+                                <div class="task-status">Not Started</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="achievements">
+            <div class="container">
+                <h2 class="section-title">Project Achievements</h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>First Sponsor Secured</h3>
+                        <p>Local Hardware Store became our first silver sponsor with $1,000 contribution!</p>
+                        <div class="achievement-date">February 22, 2026</div>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Team Complete</h3>
+                        <p>All 12 team positions filled with enthusiastic and talented students!</p>
+                        <div class="achievement-date">February 15, 2026</div>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Brand Launch</h3>
+                        <p>Bufori Bright brand identity and website officially launched!</p>
+                        <div class="achievement-date">February 26, 2026</div>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>45 Supporters</h3>
+                        <p>Reached 45 amazing supporters who believe in our project!</p>
+                        <div class="achievement-date">February 26, 2026</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="progress-gallery">
+            <div class="container">
+                <h2 class="section-title">Project Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Team+Meeting" alt="Team meeting">
+                        <div class="gallery-overlay">
+                            <h4>First Team Meeting</h4>
+                            <p>February 1, 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/300x200/FFA500/FFFFFF?text=Design+Session" alt="Design session">
+                        <div class="gallery-overlay">
+                            <h4>Design Brainstorming</h4>
+                            <p>February 8, 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/300x200/FF8C00/FFFFFF?text=CAD+Drawing" alt="CAD drawing">
+                        <div class="gallery-overlay">
+                            <h4>CAD Design Work</h4>
+                            <p>February 12, 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Bake+Sale" alt="Bake sale">
+                        <div class="gallery-overlay">
+                            <h4>Fundraising Bake Sale</h4>
+                            <p>February 26, 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/300x200/FFA500/FFFFFF?text=Material+Order" alt="Material order">
+                        <div class="gallery-overlay">
+                            <h4>First Material Order</h4>
+                            <p>February 25, 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="https://via.placeholder.com/300x200/FF8C00/FFFFFF?text=Team+Photo" alt="Team photo">
+                        <div class="gallery-overlay">
+                            <h4>Official Team Photo</h4>
+                            <p>February 20, 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bufori Bright</h3>
+                    <p>A Bright International School project bringing students together to build a real go-kart.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="fundraising.html">Fundraising</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/bright_bufori" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://instagram.com/bright-is" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@buforibright" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bufori Bright - Bright International School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Progress circle animation
+        function animateProgressCircle() {
+            const circle = document.querySelector('.circle-progress');
+            if (circle) {
+                const percentage = 35;
+                const circumference = 2 * Math.PI * 45; // radius of 45
+                const offset = circumference - (percentage / 100) * circumference;
+                
+                circle.style.setProperty('--progress', offset);
+            }
+        }
+
+        // Initialize animations when page loads
+        window.addEventListener('load', () => {
+            animateProgressCircle();
+            updateProgress();
+        });
+
+        // Gallery lightbox effect
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const img = this.querySelector('img');
+                const overlay = this.querySelector('.gallery-overlay');
+                
+                // Create modal
+                const modal = document.createElement('div');
+                modal.className = 'gallery-modal';
+                modal.innerHTML = `
+                    <div class="modal-content">
+                        <img src="${img.src}" alt="${img.alt}">
+                        <div class="modal-info">
+                            <h3>${overlay.querySelector('h4').textContent}</h3>
+                            <p>${overlay.querySelector('p').textContent}</p>
+                        </div>
+                        <button class="modal-close">&times;</button>
+                    </div>
+                `;
+                
+                document.body.appendChild(modal);
+                
+                // Close modal
+                modal.querySelector('.modal-close').addEventListener('click', () => {
+                    document.body.removeChild(modal);
+                });
+                
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        document.body.removeChild(modal);
+                    }
+                });
+            });
+        });
+    </script>
+
+    <style>
+        .circle-progress {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: conic-gradient(#FFA500 0deg, #FFA500 126deg, #f0f0f0 126deg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .circle-progress::before {
+            content: '';
+            position: absolute;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: white;
+        }
+
+        .progress-percentage {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #FFA500;
+            z-index: 1;
+        }
+
+        .progress-label {
+            font-size: 0.9rem;
+            color: #666;
+            z-index: 1;
+        }
+
+        .gallery-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .modal-content img {
+            max-width: 100%;
+            max-height: 70vh;
+            border-radius: 10px;
+        }
+
+        .modal-info {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: white;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</body>
+</html>

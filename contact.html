@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bufori Bright</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <img src="images/logo.jpeg" alt="Bufori Bright Logo" class="bb-logo-img">
+                        <span class="logo-text">Bufori Bright</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="team.html" class="nav-link">Our Team</a></li>
+                    <li><a href="fundraising.html" class="nav-link">Fundraising</a></li>
+                    <li><a href="money-management.html" class="nav-link">Money Management</a></li>
+                    <li><a href="social.html" class="nav-link">Social Media</a></li>
+                    <li><a href="progress.html" class="nav-link">Progress</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Get In Touch</h1>
+                <p class="page-subtitle">We'd love to hear from you! Contact us for questions, support, or partnerships.</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Contact Information</h2>
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-school"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>School Address</h3>
+                                    <p>Bright International School</p>
+                                    <p>123 Education Boulevard</p>
+                                    <p>Learning City, LC 12345</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Email</h3>
+                                    <p>General: <a href="mailto:buforibright@brightschool.edu">buforibright@brightschool.edu</a></p>
+                                    <p>Fundraising: <a href="mailto:fundraising@buforibright.edu">fundraising@buforibright.edu</a></p>
+                                    <p>Media: <a href="mailto:media@buforibright.edu">media@buforibright.edu</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Phone</h3>
+                                    <p>Main Office: <a href="tel:+1234567890">(123) 456-7890</a></p>
+                                    <p>Project Hotline: <a href="tel:+1234567891">(123) 456-7891</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Office Hours</h3>
+                                    <p>Monday - Friday: 8:00 AM - 4:00 PM</p>
+                                    <p>Saturday: 9:00 AM - 12:00 PM</p>
+                                    <p>Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-contact">
+                            <h3>Follow Us</h3>
+                            <div class="social-links">
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-facebook"></i>
+                                    <span>Facebook</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-youtube"></i>
+                                    <span>YouTube</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section">
+                        <h2>Send Us a Message</h2>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a topic</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="donation">Donation Information</option>
+                                    <option value="sponsorship">Sponsorship Opportunities</option>
+                                    <option value="volunteer">Volunteer to Help</option>
+                                    <option value="media">Media Inquiry</option>
+                                    <option value="partnership">Partnership Proposal</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Tell us how you'd like to get involved or ask your question..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Send me project updates via email
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="get-involved">
+            <div class="container">
+                <h2 class="section-title">Get Involved</h2>
+                <div class="involvement-options">
+                    <div class="involvement-card">
+                        <div class="involvement-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3>Make a Donation</h3>
+                        <p>Every contribution helps us reach our goal and build an amazing go-kart.</p>
+                        <a href="fundraising.html" class="btn btn-secondary">Donate Now</a>
+                    </div>
+
+                    <div class="involvement-card">
+                        <div class="involvement-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Become a Sponsor</h3>
+                        <p>Partner with us and showcase your support for STEM education.</p>
+                        <a href="fundraising.html#sponsorship" class="btn btn-secondary">Sponsorship Info</a>
+                    </div>
+
+                    <div class="involvement-card">
+                        <div class="involvement-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Volunteer</h3>
+                        <p>Share your skills and time to help our students succeed.</p>
+                        <button class="btn btn-secondary" onclick="document.getElementById('subject').value='volunteer'">Volunteer</button>
+                    </div>
+
+                    <div class="involvement-card">
+                        <div class="involvement-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <h3>Spread the Word</h3>
+                        <p>Help us reach more people by sharing our project on social media.</p>
+                        <a href="social.html" class="btn btn-secondary">Share Our Story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-contacts">
+            <div class="container">
+                <h2 class="section-title">Project Team Contacts</h2>
+                <div class="team-contacts-grid">
+                    <div class="team-contact">
+                        <div class="contact-photo">
+                            <img src="https://via.placeholder.com/80x80/FFD700/000000?text=JD" alt="Jordan Davis">
+                        </div>
+                        <div class="contact-info">
+                            <h3>Jordan Davis</h3>
+                            <p class="role">Project Leader</p>
+                            <p class="email"><a href="mailto:jordan.davis@buforibright.edu">jordan.davis@buforibright.edu</a></p>
+                            <p class="phone"><a href="tel:+1234567892">(123) 456-7892</p>
+                        </div>
+                    </div>
+
+                    <div class="team-contact">
+                        <div class="contact-photo">
+                            <img src="https://via.placeholder.com/80x80/FFA500/FFFFFF?text=SC" alt="Sarah Chen">
+                        </div>
+                        <div class="contact-info">
+                            <h3>Sarah Chen</h3>
+                            <p class="role">Co-Project Leader</p>
+                            <p class="email"><a href="mailto:sarah.chen@buforibright.edu">sarah.chen@buforibright.edu</a></p>
+                            <p class="phone"><a href="tel:+1234567893">(123) 456-7893</p>
+                        </div>
+                    </div>
+
+                    <div class="team-contact">
+                        <div class="contact-photo">
+                            <img src="https://via.placeholder.com/80x80/FFD700/000000?text=OB" alt="Olivia Brown">
+                        </div>
+                        <div class="contact-info">
+                            <h3>Olivia Brown</h3>
+                            <p class="role">Fundraising Coordinator</p>
+                            <p class="email"><a href="mailto:olivia.brown@buforibright.edu">olivia.brown@buforibright.edu</a></p>
+                            <p class="phone"><a href="tel:+1234567894">(123) 456-7894</p>
+                        </div>
+                    </div>
+
+                    <div class="team-contact">
+                        <div class="contact-photo">
+                            <img src="https://via.placeholder.com/80x80/FFA500/FFFFFF?text=SM" alt="Sophia Martinez">
+                        </div>
+                        <div class="contact-info">
+                            <h3>Sophia Martinez</h3>
+                            <p class="role">Marketing Lead</p>
+                            <p class="email"><a href="mailto:sophia.martinez@buforibright.edu">sophia.martinez@buforibright.edu</a></p>
+                            <p class="phone"><a href="tel:+1234567895">(123) 456-7895</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How can I make a donation?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can make a donation through our fundraising page using credit card, PayPal, or by contacting us directly for other payment methods. Every contribution, no matter the size, helps us reach our goal!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What is the fundraising goal?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We need to raise $10,000 to complete our go-kart project. This covers materials, tools, safety equipment, and other necessary expenses. You can track our progress on the Progress page.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can students from other schools participate?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>While the core team is from Bright International School, we welcome support and collaboration from students at other schools. You can get involved through volunteering, sharing our project, or suggesting partnerships.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How will the funds be used?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>All funds go directly to the project. You can see our detailed budget allocation on the Money Management page. We maintain complete transparency with all financial transactions.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>When will the go-kart be completed?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We aim to complete the project by June 30, 2026. Follow our Progress page for real-time updates on milestones and completion status.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bufori Bright</h3>
+                    <p>A Bright International School project bringing students together to build a real go-kart.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="fundraising.html">Fundraising</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/bright_bufori" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://instagram.com/bright-is" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@buforibright" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bufori Bright - Bright International School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (validateForm('contact-form')) {
+                const name = document.getElementById('name').value;
+                const subject = document.getElementById('subject').value;
+                
+                // Show success message
+                alert(`Thank you ${name}! Your message has been sent. We'll get back to you within 24-48 hours.`);
+                
+                // Reset form
+                this.reset();
+            }
+        });
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const faqItem = this.parentElement;
+                const answer = faqItem.querySelector('.faq-answer');
+                const icon = this.querySelector('i');
+                
+                // Toggle active state
+                faqItem.classList.toggle('active');
+                
+                // Toggle answer visibility
+                if (faqItem.classList.contains('active')) {
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    answer.style.maxHeight = '0';
+                    icon.style.transform = 'rotate(0)';
+                }
+                
+                // Close other FAQs
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem && item.classList.contains('active')) {
+                        item.classList.remove('active');
+                        item.querySelector('.faq-answer').style.maxHeight = '0';
+                        item.querySelector('.faq-question i').style.transform = 'rotate(0)';
+                    }
+                });
+            });
+        });
+
+        // Initialize FAQ answers as hidden
+        document.querySelectorAll('.faq-answer').forEach(answer => {
+            answer.style.maxHeight = '0';
+            answer.style.overflow = 'hidden';
+            answer.style.transition = 'max-height 0.3s ease';
+        });
+    </script>
+
+    <style>
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary-orange);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-orange);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            font-weight: normal;
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .btn-large {
+            padding: 15px 40px;
+            font-size: 1.1rem;
+        }
+    </style>
+</body>
+</html>

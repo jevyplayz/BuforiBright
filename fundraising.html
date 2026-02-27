@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundraising - Bufori Bright</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <img src="images/logo.jpeg" alt="Bufori Bright Logo" class="bb-logo-img">
+                        <span class="logo-text">Bufori Bright</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="team.html" class="nav-link">Our Team</a></li>
+                    <li><a href="fundraising.html" class="nav-link active">Fundraising</a></li>
+                    <li><a href="money-management.html" class="nav-link">Money Management</a></li>
+                    <li><a href="social.html" class="nav-link">Social Media</a></li>
+                    <li><a href="progress.html" class="nav-link">Progress</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Support Our Project</h1>
+                <p class="page-subtitle">Help us build the Bufori Bright go-kart and make our dream a reality</p>
+            </div>
+        </section>
+
+        <section class="fundraising-hero">
+            <div class="container">
+                <div class="fundraising-content">
+                    <div class="fundraising-info">
+                        <h2>Our Fundraising Goal</h2>
+                        <p>We need to raise $10,000 to complete our go-kart project. Your support will help us purchase materials, tools, and safety equipment needed to build a safe and amazing go-kart.</p>
+                        
+                        <div class="fundraising-progress">
+                            <div class="progress-stats">
+                                <div class="stat">
+                                    <h3 class="stat-number" data-format="currency">$2,500</h3>
+                                    <p class="stat-label">Raised So Far</p>
+                                </div>
+                                <div class="stat">
+                                    <h3 class="stat-number" data-format="currency">$10,000</h3>
+                                    <p class="stat-label">Goal</p>
+                                </div>
+                                <div class="stat">
+                                    <h3 class="stat-number" data-format="percentage">25%</h3>
+                                    <p class="stat-label">Complete</p>
+                                </div>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" style="width: 25%" data-target="25"></div>
+                            </div>
+                            <div class="countdown" data-target="2026-06-30T23:59:59">
+                                <strong>Time Remaining:</strong> <span class="countdown-timer">Loading...</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fundraising-image">
+                        <img src="https://via.placeholder.com/400x300/FFD700/000000?text=Support+Our+Dream" alt="Fundraising Campaign">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="donation-section">
+            <div class="container">
+                <h2 class="section-title">Make a Donation</h2>
+                <div class="donation-form-container">
+                    <form id="donation-form" class="donation-form">
+                        <div class="donation-amounts">
+                            <h3>Choose Your Donation Amount</h3>
+                            <div class="amount-buttons">
+                                <button type="button" class="amount-btn" onclick="selectDonationAmount(10)">$10</button>
+                                <button type="button" class="amount-btn" onclick="selectDonationAmount(25)">$25</button>
+                                <button type="button" class="amount-btn" onclick="selectDonationAmount(50)">$50</button>
+                                <button type="button class="amount-btn" onclick="selectDonationAmount(100)">$100</button>
+                                <button type="button" class="amount-btn" onclick="selectDonationAmount(250)">$250</button>
+                                <button type="button" class="amount-btn" onclick="selectDonationAmount(500)">$500</button>
+                            </div>
+                            <div class="custom-amount">
+                                <label for="custom-amount">Custom Amount:</label>
+                                <input type="number" id="custom-amount" placeholder="Enter amount" min="1" onchange="handleCustomAmount()">
+                            </div>
+                        </div>
+
+                        <input type="hidden" id="donation-amount" name="amount" value="10">
+
+                        <div class="donor-info">
+                            <h3>Your Information</h3>
+                            <div class="form-group">
+                                <label for="donor-name">Full Name *</label>
+                                <input type="text" id="donor-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="donor-email">Email Address *</label>
+                                <input type="email" id="donor-email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="donor-phone">Phone Number</label>
+                                <input type="tel" id="donor-phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="donor-message">Message (Optional)</label>
+                                <textarea id="donor-message" name="message" rows="3" placeholder="Leave us a message of encouragement!"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="anonymous" name="anonymous">
+                                    <span class="checkmark"></span>
+                                    Donate anonymously
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="payment-method">
+                            <h3>Payment Method</h3>
+                            <div class="payment-options">
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="card" checked>
+                                    <span class="radio-custom"></span>
+                                    <i class="fas fa-credit-card"></i>
+                                    Credit/Debit Card
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="paypal">
+                                    <span class="radio-custom"></span>
+                                    <i class="fab fa-paypal"></i>
+                                    PayPal
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Complete Donation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="fundraising-events">
+            <div class="container">
+                <h2 class="section-title">Upcoming Fundraising Events</h2>
+                <div class="events-grid">
+                    <div class="event-card">
+                        <div class="event-date">
+                            <div class="date">15</div>
+                            <div class="month">Mar</div>
+                        </div>
+                        <div class="event-info">
+                            <h3>School Bake Sale</h3>
+                            <p class="event-time">10:00 AM - 2:00 PM</p>
+                            <p class="event-location">Bright International School Cafeteria</p>
+                            <p>Join us for delicious homemade treats and support our project!</p>
+                            <a href="#" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-date">
+                            <div class="date">22</div>
+                            <div class="month">Mar</div>
+                        </div>
+                        <div class="event-info">
+                            <h3>Car Wash Fundraiser</h3>
+                            <p class="event-time">9:00 AM - 4:00 PM</p>
+                            <p class="event-location">School Parking Lot</p>
+                            <p>Get your car cleaned while supporting our go-kart project!</p>
+                            <a href="#" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-date">
+                            <div class="date">05</div>
+                            <div class="month">Apr</div>
+                        </div>
+                        <div class="event-info">
+                            <h3>Talent Show</h3>
+                            <p class="event-time">6:00 PM - 9:00 PM</p>
+                            <p class="event-location">School Auditorium</p>
+                            <p>Amazing performances by Bright International School students!</p>
+                            <a href="#" class="btn btn-outline">Get Tickets</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sponsorship">
+            <div class="container">
+                <h2 class="section-title">Become a Sponsor</h2>
+                <div class="sponsorship-tiers">
+                    <div class="tier-card">
+                        <h3>Bronze Sponsor</h3>
+                        <div class="tier-price">$500+</div>
+                        <ul class="tier-benefits">
+                            <li>Logo on our website</li>
+                            <li>Social media shoutout</li>
+                            <li>Thank you certificate</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-secondary">Become Bronze Sponsor</a>
+                    </div>
+
+                    <div class="tier-card featured">
+                        <h3>Silver Sponsor</h3>
+                        <div class="tier-price">$1,000+</div>
+                        <ul class="tier-benefits">
+                            <li>All Bronze benefits</li>
+                            <li>Logo on go-kart</li>
+                            <li>Invitation to launch event</li>
+                            <li>Quarterly progress updates</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary">Become Silver Sponsor</a>
+                    </div>
+
+                    <div class="tier-card">
+                        <h3>Gold Sponsor</h3>
+                        <div class="tier-price">$2,500+</div>
+                        <ul class="tier-benefits">
+                            <li>All Silver benefits</li>
+                            <li>Large logo placement</li>
+                            <li>Naming rights opportunity</li>
+                            <li>Media recognition</li>
+                            <li>Team photo with go-kart</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-secondary">Become Gold Sponsor</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="donor-recognition">
+            <div class="container">
+                <h2 class="section-title">Thank You to Our Supporters</h2>
+                <div class="donors-list">
+                    <div class="donor-category">
+                        <h3>Gold Sponsors</h3>
+                        <div class="donor-names">
+                            <span class="donor-name">Tech Solutions Inc.</span>
+                            <span class="donor-name">Bright Parents Association</span>
+                        </div>
+                    </div>
+                    <div class="donor-category">
+                        <h3>Silver Sponsors</h3>
+                        <div class="donor-names">
+                            <span class="donor-name">Local Hardware Store</span>
+                            <span class="donor-name">Johnson Family</span>
+                            <span class="donor-name">Smith Automotive</span>
+                        </div>
+                    </div>
+                    <div class="donor-category">
+                        <h3>Community Supporters</h3>
+                        <div class="donor-names">
+                            <span class="donor-name">Anonymous Donor</span>
+                            <span class="donor-name">The Chen Family</span>
+                            <span class="donor-name">Mr. Williams</span>
+                            <span class="donor-name">And 35 more...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bufori Bright</h3>
+                    <p>A Bright International School project bringing students together to build a real go-kart.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="fundraising.html">Fundraising</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/bright_bufori" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://instagram.com/bright-is" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@buforibright" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bufori Bright - Bright International School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Donation form submission
+        document.getElementById('donation-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (validateForm('donation-form')) {
+                const amount = document.getElementById('donation-amount').value;
+                const name = document.getElementById('donor-name').value;
+                
+                // Show success message
+                alert(`Thank you ${name} for your generous donation of $${amount}! Your support means the world to us.`);
+                
+                // Reset form
+                this.reset();
+                document.getElementById('donation-amount').value = '10';
+            }
+        });
+    </script>
+</body>
+</html>

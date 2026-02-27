@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - Bufori Bright</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <img src="images/logo.jpeg" alt="Bufori Bright Logo" class="bb-logo-img">
+                        <span class="logo-text">Bufori Bright</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="team.html" class="nav-link active">Our Team</a></li>
+                    <li><a href="fundraising.html" class="nav-link">Fundraising</a></li>
+                    <li><a href="money-management.html" class="nav-link">Money Management</a></li>
+                    <li><a href="social.html" class="nav-link">Social Media</a></li>
+                    <li><a href="progress.html" class="nav-link">Progress</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Meet Our Team</h1>
+                <p class="page-subtitle">The bright minds behind the Bufori Bright go-kart project</p>
+            </div>
+        </section>
+
+        <section class="team-intro">
+            <div class="container">
+                <div class="intro-content">
+                    <h2>Building Together, Learning Together</h2>
+                    <p>
+                        Our team consists of dedicated students from Bright International School, each bringing 
+                        unique skills and enthusiasm to make the Bufori Bright go-kart project a success. 
+                        From engineering to design, from fundraising to project management, every team member 
+                        plays a crucial role in turning this dream into reality.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterTeam('all')">All Members</button>
+                    <button class="filter-btn" onclick="filterTeam('leadership')">Leadership</button>
+                    <button class="filter-btn" onclick="filterTeam('engineering')">Engineering</button>
+                    <button class="filter-btn" onclick="filterTeam('design')">Design</button>
+                    <button class="filter-btn" onclick="filterTeam('fundraising')">Fundraising</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-grid">
+            <div class="container">
+                <div class="team-members">
+                    <!-- Leadership Team -->
+                    <div class="team-member" data-category="leadership">
+                        <div class="member-card">
+                            <div class="member-info">
+                                <h3>Anneka</h3>
+                                <p class="member-role">Whole Team Captain</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member" data-category="leadership">
+                        <div class="member-card">
+                            <div class="member-info">
+                                <h3>Joe</h3>
+                                <p class="member-role">Building Crew Captain</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Building Crew -->
+                    <div class="team-member" data-category="engineering">
+                        <div class="member-card">
+                            <div class="member-info">
+                                <h3>Maxime</h3>
+                                <p class="member-role">Building Crew Member</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member" data-category="engineering">
+                        <div class="member-card">
+                            <div class="member-info">
+                                <h3>Leopold</h3>
+                                <p class="member-role">Building Crew Member</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member" data-category="engineering">
+                        <div class="member-card">
+                            <div class="member-info">
+                                <h3>Dexter</h3>
+                                <p class="member-role">Building Crew Member</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member" data-category="engineering">
+                        <div class="member-card">
+                            <div class="member-info">
+                                <h3>Enzo</h3>
+                                <p class="member-role">Building Crew Member</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member" data-category="engineering">
+                        <div class="member-card">
+                            <div class="member-info">
+                                <h3>Cian</h3>
+                                <p class="member-role">Building Crew Member</p>
+                            </div>
+                        </div>
+                    </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="team-stats">
+            <div class="container">
+                <h2 class="section-title">Our Impact</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Team Members</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Different Teams</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Hours Worked</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">Amazing Project</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="join-team">
+            <div class="container">
+                <div class="join-content">
+                    <h2>Want to Join Our Team?</h2>
+                    <p>
+                        We're always looking for enthusiastic students who want to be part of this exciting project. 
+                        Whether you're interested in engineering, design, marketing, or fundraising, there's a place for you!
+                    </p>
+                    <a href="contact.html" class="btn btn-primary">Get Involved</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bufori Bright</h3>
+                    <p>A Bright International School project bringing students together to build a real go-kart.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="fundraising.html">Fundraising</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/bright_bufori" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://instagram.com/bright-is" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@buforibright" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bufori Bright - Bright International School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

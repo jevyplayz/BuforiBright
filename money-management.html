@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Management - Bufori Bright</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <img src="images/logo.jpeg" alt="Bufori Bright Logo" class="bb-logo-img">
+                        <span class="logo-text">Bufori Bright</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="team.html" class="nav-link">Our Team</a></li>
+                    <li><a href="fundraising.html" class="nav-link">Fundraising</a></li>
+                    <li><a href="money-management.html" class="nav-link active">Money Management</a></li>
+                    <li><a href="social.html" class="nav-link">Social Media</a></li>
+                    <li><a href="progress.html" class="nav-link">Progress</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">QUANTUM FINANCIAL NEXUS</h1>
+                <p class="page-subtitle">Neural-Powered Budget Analysis & Resource Allocation</p>
+            </div>
+        </section>
+
+        <section class="financial-overview">
+            <div class="container">
+                <h2 class="section-title">NEURAL FINANCIAL MATRIX</h2>
+                <div class="overview-cards">
+                    <div class="overview-card income">
+                        <div class="card-icon">
+                            <i class="fas fa-arrow-up"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>QUANTUM INCOME STREAM</h3>
+                            <div class="amount" data-format="currency">$2,500</div>
+                            <p class="change positive">+12% NEURAL GROWTH</p>
+                        </div>
+                    </div>
+
+                    <div class="overview-card expenses">
+                        <div class="card-icon">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>RESOURCE EXPENDITURE</h3>
+                            <div class="amount" data-format="currency">$800</div>
+                            <p class="change negative">-5% OPTIMIZATION</p>
+                        </div>
+                    </div>
+
+                    <div class="overview-card balance">
+                        <div class="card-icon">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>QUANTUM BALANCE</h3>
+                            <div class="amount" data-format="currency">$1,700</div>
+                            <p class="change positive">STABLE RESERVE</p>
+                        </div>
+                    </div>
+
+                    <div class="overview-card goal">
+                        <div class="card-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>PROJECT TARGET</h3>
+                            <div class="amount" data-format="currency">$10,000</div>
+                            <p class="change">25% ACHIEVED</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="budget-allocation">
+            <div class="container">
+                <h2 class="section-title">RESOURCE ALLOCATION PROTOCOLS</h2>
+                <div class="budget-content">
+                    <div class="budget-chart">
+                        <canvas id="budget-chart" width="400" height="400"></canvas>
+                    </div>
+                    <div class="budget-categories">
+                        <div class="category-item">
+                            <div class="category-info">
+                                <div class="category-color" style="background-color: #FFA500;"></div>
+                                <span class="category-name">Materials & Parts</span>
+                            </div>
+                            <div class="category-amount">$4,000 (40%)</div>
+                        </div>
+                        <div class="category-item">
+                            <div class="category-info">
+                                <div class="category-color" style="background-color: #FFD700;"></div>
+                                <span class="category-name">Tools & Equipment</span>
+                            </div>
+                            <div class="category-amount">$2,500 (25%)</div>
+                        </div>
+                        <div class="category-item">
+                            <div class="category-info">
+                                <div class="category-color" style="background-color: #FF8C00;"></div>
+                                <span class="category-name">Safety Equipment</span>
+                            </div>
+                            <div class="category-amount">$1,500 (15%)</div>
+                        </div>
+                        <div class="category-item">
+                            <div class="category-info">
+                                <div class="category-color" style="background-color: #FFA07A;"></div>
+                                <span class="category-name">Marketing & Promotion</span>
+                            </div>
+                            <div class="category-amount">$1,000 (10%)</div>
+                        </div>
+                        <div class="category-item">
+                            <div class="category-info">
+                                <div class="category-color" style="background-color: #FFB347;"></div>
+                                <span class="category-name">Contingency Fund</span>
+                            </div>
+                            <div class="category-amount">$1,000 (10%)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="recent-transactions">
+            <div class="container">
+                <h2 class="section-title">Recent Transactions</h2>
+                <div class="transaction-filters">
+                    <button class="filter-btn active" onclick="filterTransactions('all')">All</button>
+                    <button class="filter-btn" onclick="filterTransactions('income')">Income</button>
+                    <button class="filter-btn" onclick="filterTransactions('expenses')">Expenses</button>
+                </div>
+                <div class="transactions-list">
+                    <div class="transaction-item income" data-type="income">
+                        <div class="transaction-icon">
+                            <i class="fas fa-arrow-up"></i>
+                        </div>
+                        <div class="transaction-details">
+                            <h4>Bake Sale Fundraiser</h4>
+                            <p class="transaction-date">February 26, 2026</p>
+                            <p class="transaction-description">School cafeteria bake sale earnings</p>
+                        </div>
+                        <div class="transaction-amount positive">+$450</div>
+                    </div>
+
+                    <div class="transaction-item expense" data-type="expenses">
+                        <div class="transaction-icon">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="transaction-details">
+                            <h4>Steel Purchase</h4>
+                            <p class="transaction-date">February 25, 2026</p>
+                            <p class="transaction-description">Chassis frame materials</p>
+                        </div>
+                        <div class="transaction-amount negative">-$320</div>
+                    </div>
+
+                    <div class="transaction-item income" data-type="income">
+                        <div class="transaction-icon">
+                            <i class="fas fa-arrow-up"></i>
+                        </div>
+                        <div class="transaction-details">
+                            <h4>Online Donation</h4>
+                            <p class="transaction-date">February 24, 2026</p>
+                            <p class="transaction-description">Anonymous supporter</p>
+                        </div>
+                        <div class="transaction-amount positive">+$500</div>
+                    </div>
+
+                    <div class="transaction-item expense" data-type="expenses">
+                        <div class="transaction-icon">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="transaction-details">
+                            <h4>Tool Purchase</h4>
+                            <p class="transaction-date">February 23, 2026</p>
+                            <p class="transaction-description">Wrenches and socket set</p>
+                        </div>
+                        <div class="transaction-amount negative">$180</div>
+                    </div>
+
+                    <div class="transaction-item income" data-type="income">
+                        <div class="transaction-icon">
+                            <i class="fas fa-arrow-up"></i>
+                        </div>
+                        <div class="transaction-details">
+                            <h4>Silver Sponsorship</h4>
+                            <p class="transaction-date">February 22, 2026</p>
+                            <p class="transaction-description">Local Hardware Store</p>
+                        </div>
+                        <div class="transaction-amount positive">+$1,000</div>
+                    </div>
+
+                    <div class="transaction-item expense" data-type="expenses">
+                        <div class="transaction-icon">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                        <div class="transaction-details">
+                            <h4>Safety Equipment</h4>
+                            <p class="transaction-date">February 21, 2026</p>
+                            <p class="transaction-description">Helmets and protective gear</p>
+                        </div>
+                        <div class="transaction-amount negative">$300</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="expense-breakdown">
+            <div class="container">
+                <h2 class="section-title">Expense Breakdown</h2>
+                <div class="expense-grid">
+                    <div class="expense-category">
+                        <div class="category-header">
+                            <h3>Materials & Parts</h3>
+                            <span class="category-spent">$320 / $4,000</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 8%"></div>
+                        </div>
+                        <div class="expense-items">
+                            <div class="expense-item">
+                                <span>Steel Frame</span>
+                                <span>$320</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="expense-category">
+                        <div class="category-header">
+                            <h3>Tools & Equipment</h3>
+                            <span class="category-spent">$480 / $2,500</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 19%"></div>
+                        </div>
+                        <div class="expense-items">
+                            <div class="expense-item">
+                                <span>Wrench Set</span>
+                                <span>$180</span>
+                            </div>
+                            <div class="expense-item">
+                                <span>Power Drill</span>
+                                <span>$300</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="expense-category">
+                        <div class="category-header">
+                            <h3>Safety Equipment</h3>
+                            <span class="category-spent">$300 / $1,500</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 20%"></div>
+                        </div>
+                        <div class="expense-items">
+                            <div class="expense-item">
+                                <span>Helmets (2)</span>
+                                <span>$300</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="financial-reports">
+            <div class="container">
+                <h2 class="section-title">Financial Reports</h2>
+                <div class="reports-grid">
+                    <div class="report-card">
+                        <div class="report-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <h3>Monthly Budget Report</h3>
+                        <p>February 2026 financial summary and budget analysis</p>
+                        <button class="btn btn-outline">Download PDF</button>
+                    </div>
+
+                    <div class="report-card">
+                        <div class="report-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Expense Tracking</h3>
+                        <p>Detailed breakdown of all project expenses</p>
+                        <button class="btn btn-outline">View Report</button>
+                    </div>
+
+                    <div class="report-card">
+                        <div class="report-icon">
+                            <i class="fas fa-receipt"></i>
+                        </div>
+                        <h3>Donation Summary</h3>
+                        <p>Complete list of donations and sponsors</p>
+                        <button class="btn btn-outline">View Report</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="financial-transparency">
+            <div class="container">
+                <div class="transparency-content">
+                    <h2>Our Commitment to Transparency</h2>
+                    <p>
+                        At Bufori Bright, we believe in complete financial transparency. Every dollar donated goes directly 
+                        to funding our go-kart project. We regularly update our financial records and provide detailed 
+                        reports to ensure our supporters know exactly how their contributions are being used.
+                    </p>
+                    <div class="transparency-features">
+                        <div class="feature">
+                            <i class="fas fa-eye"></i>
+                            <h4>Real-time Updates</h4>
+                            <p>Financial data updated regularly</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Secure Management</h4>
+                            <p>Funds managed by school administration</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-file-alt"></i>
+                            <h4>Detailed Records</h4>
+                            <p>Every transaction documented</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bufori Bright</h3>
+                    <p>A Bright International School project bringing students together to build a real go-kart.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="fundraising.html">Fundraising</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/bright_bufori" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://instagram.com/bright-is" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@buforibright" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bufori Bright - Bright International School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Transaction filtering
+        function filterTransactions(type) {
+            const transactions = document.querySelectorAll('.transaction-item');
+            const buttons = document.querySelectorAll('.transaction-filters .filter-btn');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Filter transactions
+            transactions.forEach(transaction => {
+                if (type === 'all' || transaction.dataset.type === type) {
+                    transaction.style.display = 'flex';
+                } else {
+                    transaction.style.display = 'none';
+                }
+            });
+        }
+
+        // Budget chart
+        function drawBudgetChart() {
+            const canvas = document.getElementById('budget-chart');
+            if (!canvas) return;
+            
+            const ctx = canvas.getContext('2d');
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height / 2;
+            const radius = 150;
+            
+            const data = [
+                { label: 'Materials & Parts', value: 40, color: '#FFA500' },
+                { label: 'Tools & Equipment', value: 25, color: '#FFD700' },
+                { label: 'Safety Equipment', value: 15, color: '#FF8C00' },
+                { label: 'Marketing & Promotion', value: 10, color: '#FFA07A' },
+                { label: 'Contingency Fund', value: 10, color: '#FFB347' }
+            ];
+            
+            let currentAngle = -Math.PI / 2;
+            
+            data.forEach(segment => {
+                const sliceAngle = (segment.value / 100) * 2 * Math.PI;
+                
+                // Draw pie slice
+                ctx.beginPath();
+                ctx.arc(centerX, centerY, radius, currentAngle, currentAngle + sliceAngle);
+                ctx.lineTo(centerX, centerY);
+                ctx.fillStyle = segment.color;
+                ctx.fill();
+                
+                // Draw label
+                const labelX = centerX + Math.cos(currentAngle + sliceAngle / 2) * (radius / 2);
+                const labelY = centerY + Math.sin(currentAngle + sliceAngle / 2) * (radius / 2);
+                
+                ctx.fillStyle = '#FFFFFF';
+                ctx.font = 'bold 14px Poppins';
+                ctx.textAlign = 'center';
+                ctx.fillText(segment.value + '%', labelX, labelY);
+                
+                currentAngle += sliceAngle;
+            });
+        }
+
+        // Initialize chart when page loads
+        window.addEventListener('load', () => {
+            drawBudgetChart();
+        });
+    </script>
+</body>
+</html>
